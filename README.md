@@ -26,4 +26,4 @@
 To get started with the application, download the latest version and access the stable builds directly from the releases page.
 
 👉 **[Download the Latest Release](../../releases)**
-       
+        
